@@ -5,6 +5,7 @@
 })(globalThis, function () {
   "use strict";
 
+  //canvas coordinate space for utility maps
   const MAP_WIDTH = 800;
   const MAP_HEIGHT = 400;
   const MAPS = {

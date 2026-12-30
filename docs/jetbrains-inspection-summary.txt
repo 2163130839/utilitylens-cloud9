@@ -1,0 +1,10 @@
+IntelliJ IDEA 2025.3 (build IU-253.28294.334) headless inspections
+Date: 2026-12-30
+Command: bin/inspect.sh <project> .idea/inspectionProfiles/Project_Default.xml <output> -v2
+Results by inspection:
+  SpellCheckingInspection: 87
+  GrazieStyle: 6
+  GrazieInspection: 2
+  RequiredAttributes: 2
+  MarkdownIncorrectTableFormatting: 1
+Total: 98 problems (mostly spelling of project-specific names)

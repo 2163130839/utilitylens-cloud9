@@ -1,6 +1,6 @@
 # AI showcase — UtilityLens (honest draft)
 
-> **Draft status:** this file is intentionally incomplete until the project owner records the real JetBrains workflow and links the final demo. Do not treat the TODO fields as completed claims.
+> **Status:** JetBrains workflow recorded 2026-12-30 (see below). Demo video link still TODO.
 
 ## What was built
 
@@ -12,13 +12,12 @@ UtilityLens is a static scouting workspace for Category 1. It ships a clearly-la
 - **Human decisions:** The product scope, Category 1 direction, synthetic-data requirement, original abstract-map constraint, visual direction, schema, and final acceptance checks were specified and reviewed by the project owner.
 - **No unsupported claims:** No claim is made here that an AI assistant used GRID, JetBrains AI, Junie, or JetBrains Air.
 
-## JetBrains workflow — TODO (must be completed by the project owner)
+## JetBrains workflow
 
-- **TODO — IDE and version:** Open the repository in `[JetBrains IDE + exact version]`.
-- **TODO — meaningful use:** Record the real work performed in the IDE, for example: `[navigation / refactor / inspection / run configuration / debugging detail]`.
-- **TODO — verification:** Run `[exact command or IDE run configuration]` from the JetBrains IDE and record the result: `[pass/fail and date]`.
-- **TODO — evidence:** Add a public screenshot, short clip, or commit/link that honestly demonstrates the workflow: `[URL or repository path]`.
-- **TODO — author statement:** Replace this list with the owner’s first-person account before submission. `.idea/` is only a scaffold until that happens.
+- **IDE and version:** IntelliJ IDEA 2025.3 (build IU-253.28294.334), Linux, installed and run on the project owner's VM on 2026-12-30. The free tier was used; no Junie, JetBrains Air, or JetBrains AI claim is made.
+- **Meaningful use:** The repository was opened as the `utilitylens` project in the IDE (project tree, `app/logic.js` editor with 8 inspection warnings shown), a code comment documenting the canvas coordinate space was added in the editor, and headless inspections were run with `bin/inspect.sh` against `.idea/inspectionProfiles/Project_Default.xml` (98 problems, mostly spelling of project-specific names; summary in `docs/jetbrains-inspection-summary.txt`).
+- **Verification:** In the IDE's integrated terminal: `node --test app/tests/logic.test.js` — 7 tests, 7 pass, 0 fail (2026-12-30).
+- **Evidence:** `screenshots/jetbrains-ide.png` (IDE window with project tree, `logic.js`, and the terminal test result) and the committed `.idea/` project files (personal `workspace.xml` excluded per JetBrains' own `.idea/.gitignore`).
 
 ## Verification currently performed by Codex
 
